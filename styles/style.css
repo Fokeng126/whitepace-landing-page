@@ -131,6 +131,14 @@ body {
   height: 813px;
 }
 
+.underline {
+  background-image: url("../assets/image/ls.png");
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 100% 40.65px;
+  padding-bottom: 5px;
+}
+
 .work h1 {
   font-size: 36px;
 }
@@ -160,6 +168,14 @@ body {
   font-size: 36px;
   color: #fff;
   margin-bottom: 32px;
+}
+
+.mark {
+  background-image: url("../assets/image/ls.png");
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 100% 40.65px;
+  padding-bottom: 10px;
 }
 
 .extension p {
