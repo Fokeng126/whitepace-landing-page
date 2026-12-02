@@ -147,3 +147,34 @@ body {
   max-width: 320px;
   margin: 40px auto 0;
 }
+
+.extension {
+  background-color: #043873;
+  text-align: center;
+  padding: 40px 16px;
+  margin-top: 16px;
+  height: 813px;
+}
+
+.extension h1 {
+  font-size: 36px;
+  color: #fff;
+  margin-bottom: 32px;
+}
+
+.extension p{
+  font-size: 18px;
+  color: #fff;
+}
+
+.btn {
+  margin-bottom: 32px;
+}
+
+.extension-img {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  margin: 40px auto 0;
+}
+
