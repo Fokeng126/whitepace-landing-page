@@ -1,3 +1,13 @@
+:root {
+  --primary-color: #043873;
+  --primary-light: #4f9cf9;
+  --yellow: #ffe492;
+  --light-blue: #a7cbfc;
+  --white: #fff;
+  --dark: #212529;
+  --font-main: inter, sans-serif;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -5,7 +15,7 @@
 }
 
 body {
-  font-family: Inter, sans-serif;
+  font-family: var(--font-main);
 }
 
 .header {
@@ -14,7 +24,7 @@ body {
   align-items: center;
   height: 56px;
   padding: 16px;
-  background-color: #043873;
+  background-color: var(--primary-color);
 }
 
 .header img {
@@ -45,12 +55,12 @@ body {
 }
 
 .hero {
-  background-color: #043873;
+  background-color: var(--primary-color);
   background-image: url("../assets/image/Element.png");
   background-repeat: no-repeat;
   background-position: center top;
   background-size: cover;
-  color: #fff;
+  color: var(--white);
   text-align: center;
   padding: 32px 16px 0;
   height: 813px;
@@ -70,7 +80,7 @@ body {
 }
 
 .project {
-  background-color: white;
+  background-color: var(--white);
   text-align: center;
   padding: 40px 16px;
   margin-top: 16px;
@@ -99,8 +109,8 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background-color: #4f9cf9;
-  color: #fff;
+  background-color: var(--primary-light);
+  color: var(--white);
   padding: 12px 24px;
   border: none;
   border-radius: 8px;
@@ -124,7 +134,7 @@ body {
 }
 
 .work {
-  background-color: white;
+  background-color: var(--white);
   text-align: center;
   padding: 40px 16px;
   margin-top: 16px;
@@ -151,13 +161,14 @@ body {
 
 .work img {
   display: block;
-  width: 100%;
+  width: 288px;
+  height: 214.62px;
   max-width: 320px;
   margin: 40px auto 0;
 }
 
 .extension {
-  background-color: #043873;
+  background-color: var(--primary-color);
   text-align: center;
   padding: 40px 16px;
   margin-top: 16px;
@@ -166,7 +177,7 @@ body {
 
 .extension h1 {
   font-size: 36px;
-  color: #fff;
+  color: var(--white);
   margin-bottom: 32px;
 }
 
@@ -180,7 +191,8 @@ body {
 
 .extension p {
   font-size: 18px;
-  color: #fff;
+  color: var(--white);
+  line-height: 30px;
 }
 
 .extension-img {
@@ -188,4 +200,42 @@ body {
   width: 100%;
   max-width: 320px;
   margin: 40px auto 0;
+}
+.customise {
+  background-color: var(--white);
+  text-align: center;
+  padding: 40px 16px;
+  margin-top: 16px;
+  height: 813px;
+}
+
+.customise img {
+  display: block;
+  width: 288px;
+  height: 214.62px;
+  max-width: 320px;
+  margin: 40px auto 0;
+}
+
+.customise h1 {
+font-size: 40px;
+margin-top: 50px;
+}
+
+.touch {
+  background-image: url(../assets/image/ls1.png);
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 100% 40.65px;
+  padding-bottom: 15px;
+}
+
+.customise p {
+  font-size: 18px;
+  margin-top: 16px;
+  line-height: 23px;
+}
+
+.customise .btn {
+  margin-top: 60px;
 }
