@@ -201,6 +201,7 @@ body {
   max-width: 320px;
   margin: 40px auto 0;
 }
+
 .customise {
   background-color: var(--white);
   text-align: center;
@@ -218,12 +219,12 @@ body {
 }
 
 .customise h1 {
-font-size: 40px;
-margin-top: 50px;
+  font-size: 40px;
+  margin-top: 50px;
 }
 
 .touch {
-  background-image: url(../assets/image/ls1.png);
+  background-image: url("../assets/image/ls1.png");
   background-repeat: no-repeat;
   background-position: center bottom;
   background-size: 100% 40.65px;
