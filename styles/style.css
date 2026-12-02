@@ -162,13 +162,9 @@ body {
   margin-bottom: 32px;
 }
 
-.extension p{
+.extension p {
   font-size: 18px;
   color: #fff;
-}
-
-.btn {
-  margin-bottom: 32px;
 }
 
 .extension-img {
@@ -177,4 +173,3 @@ body {
   max-width: 320px;
   margin: 40px auto 0;
 }
-
