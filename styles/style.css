@@ -141,30 +141,9 @@ body {
   margin-top: 32px;
 }
 
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background-color: #4f9cf9;
-  color: #fff;
-  padding: 12px 24px;
-  border: none;
-  border-radius: 8px;
-  font-family: inherit;
-  font-size: 14px;
-  margin-top: 32px;
-  cursor: pointer;
-}
-
 .work img {
   display: block;
   width: 100%;
   max-width: 320px;
   margin: 40px auto 0;
 }
-
-
-
-
-
-
