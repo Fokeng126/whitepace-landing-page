@@ -34,7 +34,7 @@ body {
 
 .logo img {
   height: 24px;
-  width: auto;
+  width: 134px;
 }
 
 .menu-btn {
@@ -45,13 +45,13 @@ body {
 }
 
 .menu-btn img {
-  width: 24px;
+  width: 42px;
+  height: 24px;
 }
 
 .hero h1 {
   font-size: 36px;
-  line-height: 44px;
-  margin-bottom: 16px;
+  line-height: 100%;
 }
 
 .hero {
@@ -74,7 +74,8 @@ body {
 
 .hero-img {
   display: block;
-  width: 100%;
+  width: 286px;
+  height: 191px;
   max-width: 320px;
   margin: 40px auto 0;
 }
@@ -89,6 +90,7 @@ body {
 
 .project h1 {
   font-size: 36px;
+  line-height: 100%;
 }
 
 .highlight {
@@ -108,10 +110,11 @@ body {
 .btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   background-color: var(--primary-light);
   color: var(--white);
   padding: 12px 24px;
+  radius: 8px;
   border: none;
   border-radius: 8px;
   font-family: inherit;
@@ -121,14 +124,16 @@ body {
 }
 
 .btn img {
-  width: 16px;
-  height: auto;
+  width: 200px;
+  height: 70px;
+  gap: 10px;
   margin-bottom: 32px;
 }
 
 .project img {
   display: block;
-  width: 100%;
+  width: 286px;
+  height: 177px;
   max-width: 320px;
   margin: 40px auto 0;
 }
@@ -151,6 +156,7 @@ body {
 
 .work h1 {
   font-size: 36px;
+  width: 100%;
 }
 
 .work p {
@@ -161,8 +167,8 @@ body {
 
 .work img {
   display: block;
-  width: 288px;
-  height: 214.62px;
+  width: 279px;
+  height: 259.74px;
   max-width: 320px;
   margin: 40px auto 0;
 }
@@ -178,6 +184,8 @@ body {
 .extension h1 {
   font-size: 36px;
   color: var(--white);
+  line-height: 100%;
+  letter-spacing: -2%;
   margin-bottom: 32px;
 }
 
@@ -220,6 +228,7 @@ body {
 
 .customise h1 {
   font-size: 40px;
+  line-height: 52px;
   margin-top: 50px;
 }
 
