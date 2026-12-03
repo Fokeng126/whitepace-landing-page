@@ -114,7 +114,7 @@ body {
   background-color: var(--primary-light);
   color: var(--white);
   padding: 12px 24px;
-  radius: 8px;
+  border-radius: 8px;
   border: none;
   border-radius: 8px;
   font-family: inherit;
