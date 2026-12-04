@@ -248,3 +248,101 @@ body {
 .customise .btn {
   margin-top: 60px;
 }
+
+.pricing {
+  padding: 80px 16px;
+  gap: 60px;
+  text-align: center;
+}
+
+.pricing h1 {
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: -2%;
+  height: 88px;
+}
+
+.pricing-text {
+  font-size: 18px;
+  height: 100px;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+
+.plan {
+  background-color: var(--primary-color);
+  color: var(--white);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+}
+
+.plan h2 {
+  margin-bottom: 16px;
+}
+
+.price {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: -2%;
+  margin-bottom: 16px;
+}
+
+.personal-text {
+  font-size: 16px;
+  height: 20px;
+  line-height: 20px;
+  letter-spacing: -2%;
+  margin-bottom: 16px;
+}
+
+.features {
+  list-style: none;
+}
+
+.features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  margin-bottom: 16px;
+}
+
+.plan .btn {
+  width: 176px;
+  text-align: center;
+}
+
+.everywhere {
+  background-color: var(--primary-color);
+  text-align: left;
+  padding: 100px 16px;
+  margin-top: 16px;
+  height: 766px;
+  color: var(--white);
+}
+
+.everywhere h1 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: -2%;
+}
+.stick {
+  display: inline-block;
+  width: 274px;
+  height: 31px;
+  padding-bottom: 20px;
+  background-image: url("../assets/image/Vector (4).png");
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-size: 100% 100%;
+}
+
+.everywhere p {
+font-size: 18px;
+height: 240px;
+font-weight: 400;
+line-height: 30px;
+letter-spacing: -2%;
+}
