@@ -347,3 +347,24 @@ body {
   line-height: 30px;
   letter-spacing: -2%;
 }
+
+.data {
+  text-align: center;
+  padding: 80px 16px;
+  height: 766px;
+  }
+
+.data h1 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: -2%;
+}
+
+.data p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+
