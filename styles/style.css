@@ -22,6 +22,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  width: auto;
   height: 56px;
   padding: 16px;
   background-color: var(--primary-color);
@@ -532,4 +533,71 @@ body {
   width: 35px;
   height: 36px;
   margin-top: 20px;
+}
+
+.footer {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 80px;
+ padding: 140px 16px 32px;
+ background-color: var(--primary-color);
+ color: var(--white);
+ text-align: center;
+
+}
+
+.footer > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  list-style: none;
+}
+
+.footer a {
+  color: var(--white);
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.footer h3 {
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 36px;
+  letter-spacing: -2%;
+}
+
+.footer h4 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: -2%;
+} 
+
+.footer p {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+
+.footer-bottom {
+  margin-top: 60px;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+  padding-top: 20px;
+  border-top: 1px solid rgb(255 255 255 / 30%);
 }
